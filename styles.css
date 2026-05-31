@@ -1,0 +1,79 @@
+.bg-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('homepage.jpg') no-repeat center center;
+  background-size: cover; /* scales the image to cover the container without distortion */
+  overflow: hidden;
+  padding: 10%;
+}
+
+
+
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+  margin-right: 0.1rem;
+}
+
+@media (min-width: 992px) {
+  .dropdown-submenu:hover > .dropdown-menu {
+    display: block;
+    margin-top: -0.5rem; 
+  }
+}
+
+
+.submenu-toggle::after {
+  transform: rotate(-90deg);
+  vertical-align: .115em;
+}
+
+body {
+  height: 100vh;
+  background: rgb(36, 39, 86);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.social-icons img {
+  width: 50px;
+  height: 50px;
+  margin: 10px;
+  transition: transform 0.2s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+  
+
+
+.about-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1 1 50%;
+  max-width: 600px;
+}
+
+.about-image {
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 90%;
+  height: auto;
+}

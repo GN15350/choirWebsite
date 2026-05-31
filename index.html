@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choir Frisco High School</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <!-- background -->
+  <div class="bg-container">
+    
+    
+    <!-- navbar-->
+    <nav
+    class="navbar navbar-expand-lg navbar-dark bg-transparent px-4 fixed-top"
+    style="backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(5px);"
+  >
+    <a class="navbar-brand" href="index.html">
+      <img src="choirLogo.png" alt="logo" width="80" />
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" style="font-size: 1.07em;">Current Students</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://drive.google.com/file/d/1GL2h_Y3Y9g1POqgYVxhM4UZhNZ6FU7F3/view" target="_blank" style="font-size: 1.07em;">Calendar</a></li>
+            <li><a class="dropdown-item" href="lessons.html" style="font-size: 1.07em;">Lessons</a></li>
+            <li><a class="dropdown-item" href="https://drive.google.com/drive/folders/1IbqnfLZBpL8n-TnlUym5UEfdU2mwWXb4" target="_blank" style="font-size: 1.07em;">Newsletters</a></li>
+            <li><a class="dropdown-item" href="https://drive.google.com/file/d/1GLT17_HZ9Tt8f1kEQ-ZI3nTGDHKsrm97/view" target="_blank" style="font-size: 1.07em;">Handbook</a></li>
+            <li><a class="dropdown-item" href="letterJackets.html" style="font-size: 1.07em;">Letter Jacket Info</a></li>
+            <li class="dropdown-submenu">
+              <a class="dropdown-item dropdown-toggle submenu-toggle" href="#" style="font-size: 1.07em;">Forms</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="https://drive.google.com/file/d/1GLrbNhvy2zGtJ6zTRWzEZwdSyinLMVFd/view" target="_blank" style="font-size: 1.07em;">Choir Handbook Form</a></li>
+                <li><a class="dropdown-item " href="https://docs.google.com/forms/d/e/1FAIpQLSfOQrfPnnHk0g2HIThT3wR2avkYz1h6WoiXmjpabC6VGv0d-Q/viewform" target="_blank" style="font-size: 1.07em;">Signed Choir Forms</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="prospectiveStudents.html" style="font-size: 1.07em;">Prospective Students</a></li>
+        <li class="nav-item"><a class="nav-link" href="boosterClub.html" style="font-size: 1.07em;">Booster Club</a></li>
+        <li class="nav-item"><a class="nav-link" href="payments.html" style="font-size: 1.07em;">Payments</a></li>
+        <li class="nav-item dropdown ">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" style="font-size: 1.07em;">About Us</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <a class="dropdown-item" href="#about-us" id="about-us-link" style="font-size: 1.07em;">About Us</a>
+            <a class="dropdown-item" href="#director" id="director-link" style="font-size: 1.07em;">Meet the Director</a>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+    <!--end of navbar-->
+
+    <div class="container text-center text-white py-8">
+      <h1 class="display-1 fw-bold">Frisco High School Choir</h1>
+      <p class="lead">Building Harmony, One Note at a Time</p>
+    </div>
+  </div>
+
+  <div class="calendar-wrapper my-5 position-relative">
+    <div class="calendar-wrapper my-5 position-relative">
+      <div class="calendar-overlay"></div>
+      <div class="container p-4" style="position: relative; z-index: 2;">
+        
+        <div class="text-center mb-4 text-white">
+          <h2>Join Us at Our Upcoming Events!</h2>
+          <p>Stay connected and never miss a performance. Check out our calendar below for concerts, rehearsals, and special choir events.</p>
+        </div>
+    
+        <iframe 
+          src="https://calendar.google.com/calendar/embed?src=c_d60b8d411356050567e8c9db4d63b47f9768be4f7ec35cac36bac3a709cf9ddb%40group.calendar.google.com&ctz=America%2FChicago"
+          style="border:0; width:100%; height:900px; border-radius:15px; box-shadow: 0 8px 20px rgba(0,0,0,0.4);"
+          frameborder="0" scrolling="no">
+        </iframe>
+      </div>
+    </div>
+    </div>
+  </div>
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> <!--bootstrap js-->
+
+
+<section id="about-us" class="about-section container my-5 d-flex align-items-center flex-wrap text-white">
+  <div class="about-text flex-grow-1 p-4">
+    <h1>About Us</h1>
+    <p>
+      The Frisco High School Choir is committed to excellence in music education and performance.
+      Our mission is to inspire and engage students through the power of music while building a strong
+      community of harmony, creativity, and leadership.
+    </p>
+  </div>
+  <div class="about-image p-4">
+    <img src="aboutUs.png" alt="Choir Group" class="img-fluid rounded shadow" style="max-width: 60vh;">
+  </div>
+</section>
+
+<section id="director" class="about-section container my-5 d-flex align-items-center flex-wrap text-white">
+  <div class="about-image p-4">
+    <img src="director.jpg" alt="Director" class="img-fluid rounded shadow" style="max-width: 60vh;">
+  </div>
+  <div class="about-text flex-grow-1 p-4">
+    <h1>About the Director</h1>
+    <p>
+      Now in their 18th year of teaching and 14th year as Director of the FHS Choral Program, Tracy Bradstreet has built a reputation for excellence in choral music education. Originally from San Antonio, Bradstreet is a graduate of Winston Churchill High School. They went on to earn a Bachelor of Music Education from Stephen F. Austin State University and a Master of Music Education from Texas Woman’s University.
+During their time at SFASU, Bradstreet performed with the A Cappella Choir, Madrigal Singers, and Opera Company, while also serving as a Music Theory tutor for two years. Under their direction, the FHS Choral Program has flourished, known for its artistry, student growth, and commitment to musical excellence.
+Outside of the classroom, Bradstreet lives in Frisco with their husband, Andy, who teaches Pre-AP and AP Biology at Prosper High School. Married for over 16 years, they share a busy and joyful family life with their daughter Hailey, who is now a teenager.
+    </p>
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <p class="mb-0">&copy; 2025 Frisco High School Choir. All Rights Reserved.</p>
+  <div class="social-icons d-flex justify-content-center mt-3">
+    <a href="https://www.facebook.com/friscohighchoir" target="_blank" class="mx-2">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="10vh">
+    </a>
+
+
+    <a href="https://www.twitter.com/friscohighchoir" target="_blank" class="mx-2">
+      <img src="x.png" style="margin-right: 0px !important; margin-left: 0px !important;" alt="X" width="30">
+    </a>  
+
+
+    
+    <a href="https://instagram.com/friscohighchoir" target="_blank" class="mx-2">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" width="30">
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
